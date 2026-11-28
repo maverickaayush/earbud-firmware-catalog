@@ -1,6 +1,6 @@
 # Offline firmware analysis with Rea
 
-This write-up records the author's use of Rea and Ghidra to inspect firmware artifacts from the Noise Buds Max and iPad mini 2. The work used Rea CLI `6.8.0`, Ghidra `12.1.4`, and JDK 21 on Linux. Rea is maintained upstream by morluto. [Rea upstream](https://github.com/morluto/rea)
+This write-up documents offline inspection of the Noise Buds Max earbud firmware with Rea and Ghidra. The work used Rea CLI `6.8.0`, Ghidra `12.1.4`, and JDK 21 on Linux. Rea is maintained upstream by morluto. [Rea upstream](https://github.com/morluto/rea)
 
 ## Noise Buds Max
 
@@ -47,9 +47,3 @@ npx --yes --package rea-agents@6.8.0 rea inspect buds-max.raw.bin \
 ```
 
 The initial firmware-region inspection through Binwalk failed in the local setup. The documented import uses the decoded image and Ghidra's raw-binary loader. Reset behavior, memory-mapped I/O, and boot sequencing require runtime evidence.
-
-## iPad mini 2
-
-The second case used the cellular iPad mini 2 restore image for `iPad4,5`, iOS `12.5.8`, build `16H88`. Rea and Ghidra completed a decompilation operation on the ARM ELF baseband application `apps.mbn`. The input SHA-256 was `f81a0f0c2bc3d18927408194abdeb0c33a3ef5d7d8990269c5a54cc59716fa7f`.
-
-A separate attempt to inventory the decompressed arm64 Mach-O kernelcache ended with `provider_timeout` at the configured 330-second Ghidra startup deadline. That run produced incomplete analysis. The recorded error did not establish the cause of the timeout. The work was performed offline on restore artifacts.
