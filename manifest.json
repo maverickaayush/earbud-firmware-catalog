@@ -1,0 +1,74 @@
+[
+  {
+    "model": "Buds Max",
+    "firmware_id": 2,
+    "version_name": "2.0.2",
+    "file": "OTA_SM_709_test_git9861e1d_20251208.bin",
+    "url": "https://firmwares-cdn.gonoise.com/production/noise_audio/buds_max/OTA_SM_709_test_git9861e1d_20251208.bin",
+    "bytes": 1368160,
+    "sha256": "7b356f9b0d57801e6ec6c4d4adae87287c8299810ed6b855db85e32fda15e28f"
+  },
+  {
+    "model": "Master Buds 2",
+    "firmware_id": 3,
+    "version_name": "V1.0.0.3",
+    "file": "Mater_Buds_2_BT_OTA_N02_V1.0.0.3_date.bin",
+    "url": "https://firmwares-cdn.gonoise.com/production/noise_audio/master_buds2/Mater_Buds_2_BT_OTA_N02_V1.0.0.3_date.bin",
+    "bytes": 1959622,
+    "sha256": "7eb4eb8a926eee64dec89961648a52d9d6adc6459d423c5afdd5d188a07048a3"
+  },
+  {
+    "model": "Master Buds Open Ear",
+    "firmware_id": 4,
+    "version_name": "V3.1.0.25",
+    "file": "Master_Buds_Open_EAR_OTA_V3.1.0.25.bin",
+    "url": "https://firmwares-cdn.gonoise.com/production/noise_audio/bridgeport/Master_Buds_Open_EAR_OTA_V3.1.0.25.bin",
+    "bytes": 1107298,
+    "sha256": "e2e18ab28f0932a7283b13ed9962d21370cc804d508274a74f394b73ac49973c"
+  },
+  {
+    "model": "ALT Buds Open",
+    "firmware_id": 5,
+    "version_name": "V0.0.0.49",
+    "file": "V64.6.0.49_XH70_OWS_apk_ota.bin",
+    "url": "https://firmwares-cdn.gonoise.com/production/noise_audio/alt_ows/V64.6.0.49_XH70_OWS_apk_ota.bin",
+    "bytes": 711857,
+    "sha256": "6e9383836791b36791555976970459f83a5af69ebc8adf012deff2e90f889a5e"
+  },
+  {
+    "model": "ALT Clip",
+    "firmware_id": 6,
+    "version_name": "V0.0.0.43",
+    "file": "V63.6.0.43_OC32B_CLIP_apk_ota.bin",
+    "url": "https://firmwares-cdn.gonoise.com/production/noise_audio/alt_clip/V63.6.0.43_OC32B_CLIP_apk_ota.bin",
+    "bytes": 711073,
+    "sha256": "3b7d00dfd51fe693d93cb14e87393f9a75f7afa47eccb3dc2e1406c756b21c63"
+  },
+  {
+    "model": "ALT Buds(S)",
+    "firmware_id": 7,
+    "version_name": "V0.0.2.4",
+    "file": "024-ALT_Buds_S_.ufw",
+    "url": "https://firmwares-cdn.gonoise.com/production/noise_audio/alt_buds_s/024-ALT_Buds(S).ufw",
+    "bytes": 2007104,
+    "sha256": "8eceee31a3e59b43d4b363b50e714672d09f06ff36b45a7bbd26674647e07d8d"
+  },
+  {
+    "model": "ALT Buds",
+    "firmware_id": 8,
+    "version_name": "V0.0.2.1",
+    "file": "021-ALT_Buds.ufw",
+    "url": "https://firmwares-cdn.gonoise.com/production/noise_audio/alt_buds/021-ALT_Buds.ufw",
+    "bytes": 2230880,
+    "sha256": "4a37a72d1312ffc67455a4a0f1c2711a4354128bbd2cda692285b3a1f8816c03"
+  },
+  {
+    "model": "ALT Buds",
+    "firmware_id": 8,
+    "version_name": "V0.0.2.5",
+    "file": "025-ALT_Buds.ufw",
+    "url": "https://firmwares-cdn.gonoise.com/production/noise_audio/alt_buds/025-ALT_Buds.ufw",
+    "bytes": 2231392,
+    "sha256": "82a539cab5d2d9347d6b7338d579a8036361cd0528e14e6af66740502743bd9f"
+  }
+]
