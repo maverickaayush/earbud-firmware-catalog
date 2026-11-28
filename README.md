@@ -28,3 +28,7 @@ sha256sum --check --ignore-missing SHA256SUMS
 ```
 
 The checksums identify the cataloged bytes. Use the vendor's update process to determine device compatibility. For scripting, see [manifest.json](manifest.json).
+
+## Research write-up
+
+The Rea and Ghidra write-up documents a reproducible Buds Max raw-image import and the results of an offline iPad mini 2 analysis. [Offline firmware analysis with Rea](docs/rea-firmware-analysis.md)
