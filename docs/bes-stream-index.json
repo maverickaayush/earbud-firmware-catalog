@@ -1,0 +1,420 @@
+{
+  "Master_Buds_Open_EAR_OTA_V3.1.0.25.bin": {
+    "decoded_sha256": "056eaf1283efbe4b69f79d193887985f5518cadd75e76ed195ae57bebce9c0c0",
+    "decoded_bytes": 1870628,
+    "streams": [
+      {
+        "offset": 8,
+        "length": 75706
+      },
+      {
+        "offset": 75718,
+        "length": 83263
+      },
+      {
+        "offset": 158985,
+        "length": 72570
+      },
+      {
+        "offset": 231559,
+        "length": 81012
+      },
+      {
+        "offset": 312575,
+        "length": 81604
+      },
+      {
+        "offset": 394183,
+        "length": 79906
+      },
+      {
+        "offset": 474093,
+        "length": 83124
+      },
+      {
+        "offset": 557221,
+        "length": 81825
+      },
+      {
+        "offset": 639050,
+        "length": 78339
+      },
+      {
+        "offset": 717393,
+        "length": 61190
+      },
+      {
+        "offset": 778587,
+        "length": 92137
+      },
+      {
+        "offset": 870728,
+        "length": 108862
+      },
+      {
+        "offset": 979594,
+        "length": 70003
+      },
+      {
+        "offset": 1049601,
+        "length": 42409
+      },
+      {
+        "offset": 1092014,
+        "length": 15258
+      }
+    ]
+  },
+  "Mater_Buds_2_BT_OTA_N02_V1.0.0.3_date.bin": {
+    "decoded_sha256": "11fbc70f2436386058876e521c253edc63a273c447c23a99f36471e00c00a848",
+    "decoded_bytes": 3302020,
+    "streams": [
+      {
+        "offset": 8,
+        "length": 75615
+      },
+      {
+        "offset": 75627,
+        "length": 74554
+      },
+      {
+        "offset": 150185,
+        "length": 61799
+      },
+      {
+        "offset": 211988,
+        "length": 75915
+      },
+      {
+        "offset": 287907,
+        "length": 75927
+      },
+      {
+        "offset": 363838,
+        "length": 82221
+      },
+      {
+        "offset": 446063,
+        "length": 79683
+      },
+      {
+        "offset": 525750,
+        "length": 83420
+      },
+      {
+        "offset": 609174,
+        "length": 85023
+      },
+      {
+        "offset": 694201,
+        "length": 83946
+      },
+      {
+        "offset": 778151,
+        "length": 80078
+      },
+      {
+        "offset": 858233,
+        "length": 83408
+      },
+      {
+        "offset": 941645,
+        "length": 81006
+      },
+      {
+        "offset": 1022655,
+        "length": 75585
+      },
+      {
+        "offset": 1098244,
+        "length": 69782
+      },
+      {
+        "offset": 1168030,
+        "length": 90711
+      },
+      {
+        "offset": 1258745,
+        "length": 79684
+      },
+      {
+        "offset": 1338433,
+        "length": 28980
+      },
+      {
+        "offset": 1367417,
+        "length": 38251
+      },
+      {
+        "offset": 1405672,
+        "length": 51916
+      },
+      {
+        "offset": 1457592,
+        "length": 106331
+      },
+      {
+        "offset": 1563927,
+        "length": 121963
+      },
+      {
+        "offset": 1685894,
+        "length": 118983
+      },
+      {
+        "offset": 1804881,
+        "length": 112243
+      },
+      {
+        "offset": 1917128,
+        "length": 35353
+      },
+      {
+        "offset": 1952485,
+        "length": 7111
+      }
+    ]
+  },
+  "OTA_SM_709_test_git9861e1d_20251208.bin": {
+    "decoded_sha256": "879dd9270e1554446cb135d93fa5a719b6dd47d70128bd37f604ae536fde6bdd",
+    "decoded_bytes": 2492136,
+    "streams": [
+      {
+        "offset": 8,
+        "length": 77509
+      },
+      {
+        "offset": 77521,
+        "length": 60464
+      },
+      {
+        "offset": 137989,
+        "length": 79349
+      },
+      {
+        "offset": 217342,
+        "length": 62846
+      },
+      {
+        "offset": 280192,
+        "length": 69831
+      },
+      {
+        "offset": 350027,
+        "length": 81083
+      },
+      {
+        "offset": 431114,
+        "length": 80461
+      },
+      {
+        "offset": 511579,
+        "length": 79128
+      },
+      {
+        "offset": 590711,
+        "length": 83848
+      },
+      {
+        "offset": 674563,
+        "length": 81380
+      },
+      {
+        "offset": 755947,
+        "length": 74973
+      },
+      {
+        "offset": 830924,
+        "length": 91685
+      },
+      {
+        "offset": 922613,
+        "length": 53994
+      },
+      {
+        "offset": 976611,
+        "length": 46117
+      },
+      {
+        "offset": 1022732,
+        "length": 78539
+      },
+      {
+        "offset": 1101275,
+        "length": 76499
+      },
+      {
+        "offset": 1177778,
+        "length": 82580
+      },
+      {
+        "offset": 1260362,
+        "length": 75652
+      },
+      {
+        "offset": 1336018,
+        "length": 31351
+      },
+      {
+        "offset": 1367373,
+        "length": 761
+      }
+    ]
+  },
+  "V63.6.0.43_OC32B_CLIP_apk_ota.bin": {
+    "decoded_sha256": "532e0e495c6e6e890178fe60120447204e5464f4431aaedcbbba5bf8d94c1aad",
+    "decoded_bytes": 1145952,
+    "streams": [
+      {
+        "offset": 8,
+        "length": 40178
+      },
+      {
+        "offset": 40190,
+        "length": 39702
+      },
+      {
+        "offset": 79896,
+        "length": 27842
+      },
+      {
+        "offset": 107742,
+        "length": 34289
+      },
+      {
+        "offset": 142035,
+        "length": 41918
+      },
+      {
+        "offset": 183957,
+        "length": 41801
+      },
+      {
+        "offset": 225762,
+        "length": 42341
+      },
+      {
+        "offset": 268107,
+        "length": 41555
+      },
+      {
+        "offset": 309666,
+        "length": 40855
+      },
+      {
+        "offset": 350525,
+        "length": 43137
+      },
+      {
+        "offset": 393666,
+        "length": 32785
+      },
+      {
+        "offset": 426455,
+        "length": 37295
+      },
+      {
+        "offset": 463754,
+        "length": 33814
+      },
+      {
+        "offset": 497572,
+        "length": 18877
+      },
+      {
+        "offset": 516453,
+        "length": 49803
+      },
+      {
+        "offset": 566260,
+        "length": 63084
+      },
+      {
+        "offset": 629348,
+        "length": 62522
+      },
+      {
+        "offset": 691874,
+        "length": 19173
+      }
+    ]
+  },
+  "V64.6.0.49_XH70_OWS_apk_ota.bin": {
+    "decoded_sha256": "54ab193d819e48743548792e134b9ac232f5e13929382a937359a2de0f1afd9f",
+    "decoded_bytes": 1146336,
+    "streams": [
+      {
+        "offset": 8,
+        "length": 40184
+      },
+      {
+        "offset": 40196,
+        "length": 39727
+      },
+      {
+        "offset": 79927,
+        "length": 27825
+      },
+      {
+        "offset": 107756,
+        "length": 34184
+      },
+      {
+        "offset": 141944,
+        "length": 41998
+      },
+      {
+        "offset": 183946,
+        "length": 41627
+      },
+      {
+        "offset": 225577,
+        "length": 42576
+      },
+      {
+        "offset": 268157,
+        "length": 41498
+      },
+      {
+        "offset": 309659,
+        "length": 40830
+      },
+      {
+        "offset": 350493,
+        "length": 43279
+      },
+      {
+        "offset": 393776,
+        "length": 32887
+      },
+      {
+        "offset": 426667,
+        "length": 36846
+      },
+      {
+        "offset": 463517,
+        "length": 34516
+      },
+      {
+        "offset": 498037,
+        "length": 18916
+      },
+      {
+        "offset": 516957,
+        "length": 49131
+      },
+      {
+        "offset": 566092,
+        "length": 63042
+      },
+      {
+        "offset": 629138,
+        "length": 62571
+      },
+      {
+        "offset": 691713,
+        "length": 20118
+      }
+    ]
+  }
+}

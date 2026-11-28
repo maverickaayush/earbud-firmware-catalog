@@ -27,3 +27,15 @@ The excerpts come from the Ghidra analysis of `024-ALT_Buds_S_.ufw` (version `V0
 | `FUN_0fe3dabe` | Invokes one routine and returns a constant zero. |
 
 The generated names and pseudocode describe the static decompiler output. The original symbol names and application-level roles of these two routines remain unverified.
+
+## Reproduce all five BES images
+
+The stream index records each compressed byte range and the decoded image's expected size and SHA-256. The Python 3 decoder checks the vendor package against the catalog and validates the reconstructed image before writing it to a new file. [Stream index](bes-stream-index.json) · [Decoder](../tools/decode_bes.py)
+
+From the repository root, run the decoder with a downloaded BES package and an unused output path.
+
+```sh
+python3 tools/decode_bes.py Mater_Buds_2_BT_OTA_N02_V1.0.0.3_date.bin master-buds-2.raw.bin
+```
+
+The decoded images are the inputs used for the Ghidra imports. This reconstruction was checked byte for byte against the archived images for Buds Max, Master Buds 2, Master Buds Open Ear, ALT Clip, and ALT Buds Open.
