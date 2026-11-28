@@ -32,3 +32,5 @@ The checksums identify the cataloged bytes. Use the vendor's update process to d
 ## Research write-up
 
 The Rea and Ghidra write-up documents how to reconstruct and inspect the Buds Max firmware image. [Offline firmware analysis with Rea](docs/rea-firmware-analysis.md)
+
+The static analysis notes cover all eight firmware packages, compare two ALT Buds versions, and include selected ALT Buds(S) Ghidra pseudocode. [Earbud firmware static analysis](docs/earbud-static-analysis.md)

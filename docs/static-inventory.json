@@ -1,0 +1,74 @@
+[
+  {
+    "file": "021-ALT_Buds.ufw",
+    "size": 2230880,
+    "sha256": "4a37a72d1312ffc67455a4a0f1c2711a4354128bbd2cda692285b3a1f8816c03",
+    "whole_file_entropy": 7.965741,
+    "strings_n6_count": 3927,
+    "decompressed_size": null,
+    "lzma_stream_count": 0
+  },
+  {
+    "file": "024-ALT_Buds_S_.ufw",
+    "size": 2007104,
+    "sha256": "8eceee31a3e59b43d4b363b50e714672d09f06ff36b45a7bbd26674647e07d8d",
+    "whole_file_entropy": 7.957292,
+    "strings_n6_count": 3668,
+    "decompressed_size": null,
+    "lzma_stream_count": 0
+  },
+  {
+    "file": "025-ALT_Buds.ufw",
+    "size": 2231392,
+    "sha256": "82a539cab5d2d9347d6b7338d579a8036361cd0528e14e6af66740502743bd9f",
+    "whole_file_entropy": 7.965366,
+    "strings_n6_count": 3945,
+    "decompressed_size": null,
+    "lzma_stream_count": 0
+  },
+  {
+    "file": "Master_Buds_Open_EAR_OTA_V3.1.0.25.bin",
+    "size": 1107298,
+    "sha256": "e2e18ab28f0932a7283b13ed9962d21370cc804d508274a74f394b73ac49973c",
+    "whole_file_entropy": 7.999809,
+    "strings_n6_count": 1898,
+    "decompressed_size": 1870628,
+    "lzma_stream_count": 15
+  },
+  {
+    "file": "Mater_Buds_2_BT_OTA_N02_V1.0.0.3_date.bin",
+    "size": 1959622,
+    "sha256": "7eb4eb8a926eee64dec89961648a52d9d6adc6459d423c5afdd5d188a07048a3",
+    "whole_file_entropy": 7.999914,
+    "strings_n6_count": 3138,
+    "decompressed_size": 3302020,
+    "lzma_stream_count": 26
+  },
+  {
+    "file": "OTA_SM_709_test_git9861e1d_20251208.bin",
+    "size": 1368160,
+    "sha256": "7b356f9b0d57801e6ec6c4d4adae87287c8299810ed6b855db85e32fda15e28f",
+    "whole_file_entropy": 7.999875,
+    "strings_n6_count": 2217,
+    "decompressed_size": 2492136,
+    "lzma_stream_count": 20
+  },
+  {
+    "file": "V63.6.0.43_OC32B_CLIP_apk_ota.bin",
+    "size": 711073,
+    "sha256": "3b7d00dfd51fe693d93cb14e87393f9a75f7afa47eccb3dc2e1406c756b21c63",
+    "whole_file_entropy": 7.99973,
+    "strings_n6_count": 1218,
+    "decompressed_size": 1145952,
+    "lzma_stream_count": 18
+  },
+  {
+    "file": "V64.6.0.49_XH70_OWS_apk_ota.bin",
+    "size": 711857,
+    "sha256": "6e9383836791b36791555976970459f83a5af69ebc8adf012deff2e90f889a5e",
+    "whole_file_entropy": 7.999756,
+    "strings_n6_count": 1192,
+    "decompressed_size": 1146336,
+    "lzma_stream_count": 18
+  }
+]
